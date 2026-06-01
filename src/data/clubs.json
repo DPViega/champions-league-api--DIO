@@ -1,0 +1,202 @@
+[
+    {
+        "id": 1,
+        "name": "Real Madrid",
+        "country": "Spain"
+    },
+    {
+        "id": 2,
+        "name": "Manchester City",
+        "country": "England"
+    },
+    {
+        "id": 3,
+        "name": "Bayern München",
+        "country": "Germany"
+    },
+    {
+        "id": 4,
+        "name": "Paris Saint-Germain",
+        "country": "France"
+    },
+    {
+        "id": 5,
+        "name": "Barcelona",
+        "country": "Spain"
+    },
+    {
+        "id": 6,
+        "name": "Arsenal",
+        "country": "England"
+    },
+    {
+        "id": 7,
+        "name": "Liverpool",
+        "country": "England"
+    },
+    {
+        "id": 8,
+        "name": "Chelsea",
+        "country": "England"
+    },
+    {
+        "id": 9,
+        "name": "Tottenham Hotspur",
+        "country": "England"
+    },
+    {
+        "id": 10,
+        "name": "Newcastle United",
+        "country": "England"
+    },
+    {
+        "id": 11,
+        "name": "Aston Villa",
+        "country": "England"
+    },
+    {
+        "id": 12,
+        "name": "Bayer Leverkusen",
+        "country": "Germany"
+    },
+    {
+        "id": 13,
+        "name": "Borussia Dortmund",
+        "country": "Germany"
+    },
+    {
+        "id": 14,
+        "name": "Atlético de Madrid",
+        "country": "Spain"
+    },
+    {
+        "id": 15,
+        "name": "Juventus",
+        "country": "Italy"
+    },
+    {
+        "id": 16,
+        "name": "AC Milan",
+        "country": "Italy"
+    },
+    {
+        "id": 17,
+        "name": "Inter Milan",
+        "country": "Italy"
+    },
+    {
+        "id": 18,
+        "name": "Atalanta",
+        "country": "Italy"
+    },
+    {
+        "id": 19,
+        "name": "Sporting CP",
+        "country": "Portugal"
+    },
+    {
+        "id": 20,
+        "name": "Benfica",
+        "country": "Portugal"
+    },
+    {
+        "id": 21,
+        "name": "Porto",
+        "country": "Portugal"
+    },
+    {
+        "id": 22,
+        "name": "Monaco",
+        "country": "France"
+    },
+    {
+        "id": 23,
+        "name": "Lille",
+        "country": "France"
+    },
+    {
+        "id": 24,
+        "name": "Galatasaray",
+        "country": "Turkey"
+    },
+    {
+        "id": 25,
+        "name": "Feyenoord",
+        "country": "Netherlands"
+    },
+    {
+        "id": 26,
+        "name": "PSV Eindhoven",
+        "country": "Netherlands"
+    },
+    {
+        "id": 27,
+        "name": "Club Brugge",
+        "country": "Belgium"
+    },
+    {
+        "id": 28,
+        "name": "Union Saint-Gilloise",
+        "country": "Belgium"
+    },
+    {
+        "id": 29,
+        "name": "Celtic",
+        "country": "Scotland"
+    },
+    {
+        "id": 30,
+        "name": "Red Bull Salzburg",
+        "country": "Austria"
+    },
+    {
+        "id": 31,
+        "name": "Sturm Graz",
+        "country": "Austria"
+    },
+    {
+        "id": 32,
+        "name": "Sparta Prague",
+        "country": "Czech Republic"
+    },
+    {
+        "id": 33,
+        "name": "Slovan Bratislava",
+        "country": "Slovakia"
+    },
+    {
+        "id": 34,
+        "name": "Dinamo Zagreb",
+        "country": "Croatia"
+    },
+    {
+        "id": 35,
+        "name": "Bodø/Glimt",
+        "country": "Norway"
+    },
+    {
+        "id": 36,
+        "name": "Kairat",
+        "country": "Kazakhstan"
+    },
+    {
+        "id": 37,
+        "name": "Pafos",
+        "country": "Cyprus"
+    },
+    {
+        "id": 38,
+        "name": "Napoli",
+        "country": "Italy"
+    },
+    {
+        "id": 39,
+        "name": "RB Leipzig",
+        "country": "Germany"
+    },
+    {
+        "id": 40,
+        "name": "Shakhtar Donetsk",
+        "country": "Ukraine"
+    }
+]
