@@ -1,6 +1,6 @@
 <div align="center">
 
-  <img src="https://1000logos.net/uefa-champions-league-logo/" alt="Champions League Logo" height="150">
+  <img src="https://imgs.search.brave.com/-hbyoPogQOwAPdbb_Zd0rzu7XoPXzDLk1W9kXNrsjyM/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly8xMDAw/bG9nb3MubmV0L3dw/LWNvbnRlbnQvdXBs/b2Fkcy8yMDIyLzAx/L1VFRkEtQ2hhbXBp/b25zLUxlYWd1ZS1s/b2dvLTUwMHgyODEu/cG5n" alt="Champions League Logo" height="150">
 
   <h1 align="center"><strong>Champions League API</strong></h1>
   <p align="center">
