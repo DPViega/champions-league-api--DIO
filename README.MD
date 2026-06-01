@@ -1,6 +1,6 @@
 <div align="center">
 
-  <img src="https://imgs.search.brave.com/XcWv65y71SPa8jC_Q9TtWSk2WOKxfZZmxu_xPBSQKxg/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9jaXR5/LXBuZy5iLWNkbi5u/ZXQvdGh1bWJuYWls/L3RodW1ibmFpbF9w/dWJsaWMvdXBsb2Fk/cy9wcmV2aWV3L2hk/LXVlZmEtY2hhbXBp/b25zLWxlYWd1ZS13/aGl0ZS1sb2dvLXRy/YW5zcGFyZW50LWJh/Y2tncm91bmQtNzAx/NzUxNzEyMjQxNTM3/em8yZmd5c2pzYy5w/bmc_dj0yMDI2MDEx/NTE2" alt="Champions League Logo" height="150">
+  <img src="https://1000logos.net/uefa-champions-league-logo/" alt="Champions League Logo" height="150">
 
   <h1 align="center"><strong>Champions League API</strong></h1>
   <p align="center">
