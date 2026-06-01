@@ -4,8 +4,8 @@
 
   <h1 align="center"><strong>Champions League API</strong></h1>
   <p align="center">
-    API RESTful desenvolvida com <b>Node.js</b> e <b>Express</b> para consulta e gerenciamento de <b>jogadores</b> e <b>clubes</b> da UEFA Champions League.<br>
-    Projeto desenvolvido durante o <b>Bootcamp Node.JS</b> da <a href="https://www.dio.me/">DIO</a>.
+    A RESTful API built with <b>Node.js</b> and <b>Express</b> to manage and query <b>players</b> and <b>clubs</b> from the UEFA Champions League.<br>
+    Developed as a final challenge of the <b>Node.JS Bootcamp</b> by <a href="https://www.dio.me/">DIO</a>.
   </p>
 
 </div>
@@ -22,50 +22,51 @@
 
 ---
 
-## 📋 Sobre o Projeto
+## 📋 About
 
-Esta API simula um backend para a UEFA Champions League, oferecendo endpoints para:
+This API simulates a backend for the UEFA Champions League, providing endpoints to:
 
-- Listar todos os **jogadores** cadastrados
-- Buscar um **jogador por ID**
-- **Criar**, **atualizar** e **deletar** jogadores
-- Listar todos os **clubes** participantes
+- List all registered **players**
+- Fetch a **player by ID**
+- **Create**, **update**, and **delete** players
+- List all participating **clubs**
 
-A aplicação segue a arquitetura em camadas (**Controller → Service → Repository**), com uso de modelos TypeScript fortemente tipados.
-
----
-
-## 🚀 Tecnologias
-
-### 📦 Dependências
-
-| Pacote | Descrição |
-|---|---|
-| [express](https://www.npmjs.com/package/express) | Framework web minimalista para Node.js |
-| [typescript](https://www.npmjs.com/package/typescript) | Superset tipado do JavaScript |
-| [tsx](https://www.npmjs.com/package/tsx) | Executa TypeScript diretamente no Node.js |
-| [tsup](https://www.npmjs.com/package/tsup) | Bundler TypeScript com zero configuração |
-| [nodemon](https://www.npmjs.com/package/nodemon) | Reinicia o servidor automaticamente ao detectar mudanças |
-| [@types/express](https://www.npmjs.com/package/@types/express) | Tipagens para o Express |
-| [@types/node](https://www.npmjs.com/package/@types/node) | Tipagens para as APIs do Node.js |
-
-### 📄 Arquivos de Configuração
-
-| Arquivo | Descrição |
-|---|---|
-| `.gitignore` | Ignora `node_modules` e outros arquivos desnecessários |
-| `.env` | Variáveis de ambiente (ex.: `PORT`) |
-| `tsconfig.json` | Configurações do compilador TypeScript |
+The application follows a layered architecture (**Controller → Service → Repository**) with strongly-typed TypeScript models.
 
 ---
 
-## 🗂️ Estrutura do Projeto
+## 🚀 Technologies
+
+### 📦 Dependencies
+
+| Package | Description |
+|---|---|
+| [express](https://www.npmjs.com/package/express) | Minimal and flexible Node.js web framework |
+| [cors](https://www.npmjs.com/package/cors) | Middleware for enabling Cross-Origin Resource Sharing |
+| [typescript](https://www.npmjs.com/package/typescript) | Typed superset of JavaScript |
+| [tsx](https://www.npmjs.com/package/tsx) | Run TypeScript directly in Node.js |
+| [tsup](https://www.npmjs.com/package/tsup) | Zero-config TypeScript bundler powered by esbuild |
+| [nodemon](https://www.npmjs.com/package/nodemon) | Auto-restart the server on file changes |
+| [@types/express](https://www.npmjs.com/package/@types/express) | Type definitions for Express |
+| [@types/node](https://www.npmjs.com/package/@types/node) | Type definitions for Node.js APIs |
+
+### 📄 Configuration Files
+
+| File | Description |
+|---|---|
+| `.gitignore` | Excludes `node_modules`, `dist`, and other unnecessary files |
+| `.env` | Environment variables (e.g., `PORT`) |
+| `tsconfig.json` | TypeScript compiler options |
+
+---
+
+## 🗂️ Project Structure
 
 ```
 src/
-├── app.ts                  # Configuração do Express e middlewares
-├── server.ts               # Inicialização do servidor
-├── routes.ts               # Definição de todas as rotas da API
+├── app.ts                  # Express setup and middlewares
+├── server.ts               # Server initialization
+├── routes.ts               # All API route definitions
 ├── controllers/
 │   ├── players-controller.ts
 │   └── clubs-controllers.ts
@@ -81,37 +82,37 @@ src/
 │   ├── statistics-models.ts
 │   └── http-statuscode-model.ts
 ├── utils/
-│   ├── http-helper.ts      # Helpers para respostas HTTP padronizadas
-│   └── status-code.ts      # Enumeração de status codes HTTP
+│   ├── http-helper.ts      # Helpers for standardized HTTP responses
+│   └── status-code.ts      # HTTP status code enumerations
 └── data/
-    └── clubs.json          # Base de dados local dos clubes
+    └── clubs.json          # Local clubs database
 ```
 
 ---
 
-## 🛣️ Endpoints da API
+## 🛣️ API Endpoints
 
 Base URL: `http://localhost:{PORT}/api`
 
 ### 🧑‍⚽ Players
 
-| Método | Rota | Descrição |
+| Method | Route | Description |
 |---|---|---|
-| `GET` | `/players` | Retorna todos os jogadores |
-| `GET` | `/players/:id` | Retorna um jogador pelo ID |
-| `POST` | `/players` | Cadastra um novo jogador |
-| `PATCH` | `/players/:id` | Atualiza as estatísticas de um jogador |
-| `DELETE` | `/players/:id` | Remove um jogador pelo ID |
+| `GET` | `/players` | Returns all players |
+| `GET` | `/players/:id` | Returns a player by ID |
+| `POST` | `/players` | Creates a new player |
+| `PATCH` | `/players/:id` | Updates a player's statistics |
+| `DELETE` | `/players/:id` | Removes a player by ID |
 
-#### Modelo de Jogador (`PlayerModel`)
+#### Player Model (`PlayerModel`)
 
 ```json
 {
   "id": 1,
   "name": "Vinicius Junior",
   "club": "Real Madrid",
-  "nationality": "Brasil",
-  "position": "Atacante",
+  "nationality": "Brazil",
+  "position": "Forward",
   "statistics": {
     "Overall": 90,
     "Pace": 95,
@@ -126,69 +127,72 @@ Base URL: `http://localhost:{PORT}/api`
 
 ### 🏟️ Clubs
 
-| Método | Rota | Descrição |
+| Method | Route | Description |
 |---|---|---|
-| `GET` | `/clubs` | Retorna todos os clubes |
+| `GET` | `/clubs` | Returns all clubs |
 
 ---
 
 ## ⚡ Scripts
 
-| Script | Descrição |
+| Script | Description |
 |---|---|
-| `npm run dist` | Compila os arquivos TypeScript para JavaScript na pasta `dist` |
-| `npm run start:dev` | Inicia o servidor em modo de desenvolvimento carregando o `.env` |
-| `npm run start:watch` | Inicia com **hot reload** — reinicia automaticamente ao salvar arquivos `.ts` |
-| `npm run start:dist` | Compila e executa a versão de produção em `dist` |
+| `npm run dist` | Compiles TypeScript files to JavaScript in the `dist` folder |
+| `npm run start:dev` | Starts the server in development mode loading variables from `.env` |
+| `npm run start:watch` | Starts with **hot reload** — auto-restarts on `.ts` file changes |
+| `npm run start:dist` | Compiles and runs the production build from `dist` |
 
 ---
 
-## 👨‍💻 Como Usar
+## 👨‍💻 Getting Started
 
-Você precisa ter instalado: [Git](https://git-scm.com), [Node.js v20+](https://nodejs.org/en/) e [NPM v10+](https://nodejs.org/en/).
+Requirements: [Git](https://git-scm.com), [Node.js v20+](https://nodejs.org/en/) and [NPM v10+](https://nodejs.org/en/).
 
 ```bash
-# 1. Clone o repositório
-$ git clone https://github.com/seu-usuario/champions-league-api
+# 1. Clone the repository
+$ git clone https://github.com/DPViega/champions-league-api--DIO.git
 
-# 2. Acesse a pasta do projeto
-$ cd champions-league-api
+# 2. Navigate into the project folder
+$ cd champions-league-api--DIO
 
-# 3. Instale as dependências
+# 3. Install dependencies
 $ npm install
 
-# 4. Configure as variáveis de ambiente
-# Crie um arquivo .env na raiz com:
+# 4. Set up environment variables
+# Create a .env file at the root with:
 # PORT=3000
 
-# 5. Inicie o servidor em modo de desenvolvimento
+# 5. Start the development server
 $ npm run start:watch
 ```
 
-O servidor estará rodando em `http://localhost:3000`.
+The server will be running at `http://localhost:3000`.
 
 ---
 
-## 📬 Exemplo de Requisição
+## 📬 Request Examples
 
 ```bash
-# Listar todos os jogadores
+# List all players
 curl http://localhost:3000/api/players
 
-# Buscar clube por ID
+# Get player by ID
 curl http://localhost:3000/api/players/1
 
-# Criar um novo jogador
+# Create a new player
 curl -X POST http://localhost:3000/api/players \
   -H "Content-Type: application/json" \
-  -d '{"name":"Bellingham","club":"Real Madrid","nationality":"Inglaterra","position":"Meia","statistics":{"Overall":89,"Pace":78,"Shooting":85,"Passing":86,"Dribbling":88,"Defending":70,"Physical":80}}'
+  -d '{"name":"Bellingham","club":"Real Madrid","nationality":"England","position":"Midfielder","statistics":{"Overall":89,"Pace":78,"Shooting":85,"Passing":86,"Dribbling":88,"Defending":70,"Physical":80}}'
+
+# List all clubs
+curl http://localhost:3000/api/clubs
 ```
 
 ---
 
 ## 🏫 Bootcamp
 
-Projeto desenvolvido como desafio final do **Bootcamp Node.JS** da [DIO (Digital Innovation One)](https://www.dio.me/).
+Project developed as a final challenge of the **Node.JS Bootcamp** by [DIO (Digital Innovation One)](https://www.dio.me/).
 
 ---
 
